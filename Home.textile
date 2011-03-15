@@ -1,6 +1,6 @@
 Sesametools is a collection of useful components for use with the "Sesame":http://openrdf.org RDF framework.  It includes:
 * *CachingSail* -- an in-memory cache for Sail data
-* *Sesametools* common utilities -- miscellaneous useful classes
+* *Sesametools common utilities* -- miscellaneous useful classes
 * *ConstrainedSail* -- a Sail implementation which interacts only with given named graphs.  Useful for simple access control.
 * *DebugSail* -- a verbose Sail implementation, for debugging purposes
 * *DecomposeSail* -- a Sail implementation which decomposes tuple queries into individual getStatements calls
