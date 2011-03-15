@@ -5,7 +5,7 @@ Sesametools is a collection of useful components for use with the "Sesame":http:
 * *DebugSail* -- a verbose Sail implementation, for debugging purposes
 * *DecomposeSail* -- a Sail implementation which decomposes tuple queries into individual getStatements calls
 * *DeduplicationSail* -- a Sail implementation which avoids duplicate statements.  For use with triple stores such as AllegroGraph which otherwise allow duplicates.
-* *LinkedDataServer* -- a RESTful web service to publish a Sesame data store as Linked Data
+* [[LinkedDataServer]] -- a RESTful web service to publish a Sesame data store as Linked Data
 * *MappingSail* -- a Sail which translates between two URI spaces.  Used by LinkedDataServer.
 * *N-Quads utilities* -- including an N-Quads parser and writer
 * *RDF/JSON utilities* -- including a parser and writer for the Talis "RDF/JSON":http://n2.talis.com/wiki/Talk:RDF_JSON_Specification format.  Includes support for Named Graphs.
