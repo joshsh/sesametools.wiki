@@ -25,4 +25,4 @@ Now if you issue a GET request for an externally-visible URI:
 
     wget --header="Accept: application/rdf+xml" http://localhost:8182/person/arthur
 
-you should receive an RDF description of the resource `http://example.org/person/arthur` after appropriate redirection and content negotiation.
+you should receive an RDF description of that resource (internally referred to as `http://example.org/person/arthur`) after appropriate redirection and content negotiation.
