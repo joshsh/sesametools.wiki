@@ -18,6 +18,7 @@ LinkedDataServer server = new LinkedDataServer(
 
 server.getRouter().attach("/person", WebResource.class);
 server.getRouter().attach("/graph", GraphResource.class);
+
 server.start();
 ```
 
