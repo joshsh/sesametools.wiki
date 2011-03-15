@@ -4,20 +4,22 @@ As the resources your data describes are often in a URI space other than your ow
 
 Here is a usage example:
 
-    Sail = new MemoryStore();
-    sail.initialize();
+```java
+Sail = new MemoryStore();
+sail.initialize();
 
-    [now add some data to the Sail]
+[add some data to the Sail]
 
-    LinkedDataServer server = new LinkedDataServer(
-        sail,
-        "http://example.org",
-        "http://localhost:8182",
-        8182);
+LinkedDataServer server = new LinkedDataServer(
+    sail,
+    "http://example.org",
+    "http://localhost:8182",
+    8182);
 
-    server.getRouter().attach("/person", WebResource.class);
-    server.getRouter().attach("/graph", GraphResource.class);
-    server.start();
+server.getRouter().attach("/person", WebResource.class);
+server.getRouter().attach("/graph", GraphResource.class);
+server.start();
+```
 
 Now if you issue a GET request for an externally-visible URI:
 
