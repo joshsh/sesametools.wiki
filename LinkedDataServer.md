@@ -34,3 +34,21 @@ If you execute a SPARQL query against the "/sparql" endpoint:
     wget "http://localhost:8182/sparql?query=SELECT%20%3Fs%20%3Fp%20%3Fo%20WHERE%20%7B%20%3Fs%20%3Fp%20%3Fo%20%7D%20LIMIT%2010"
 
 you should receive results in the SPARQL XML format.
+
+To include LinkedDataServer in a Maven-based project, add the following to the project's POM:
+
+```xml
+        <dependency>
+            <groupId>net.fortytwo.sesametools</groupId>
+            <artifactId>linked-data-server</artifactId>
+            <version>1.6</version>
+        </dependency>
+
+        ...
+
+        <repository>
+            <id>fortytwo</id>
+            <name>fortytwo.net Maven repository</name>
+            <url>http://fortytwo.net/maven2</url>
+        </repository>
+```
