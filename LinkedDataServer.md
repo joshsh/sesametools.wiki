@@ -41,14 +41,6 @@ To include LinkedDataServer in a Maven-based project, add the following to the p
         <dependency>
             <groupId>net.fortytwo.sesametools</groupId>
             <artifactId>linked-data-server</artifactId>
-            <version>1.6</version>
+            <version>1.7</version>
         </dependency>
-
-        ...
-
-        <repository>
-            <id>fortytwo</id>
-            <name>fortytwo.net Maven repository</name>
-            <url>http://fortytwo.net/maven2</url>
-        </repository>
 ```
